@@ -19,7 +19,13 @@ import {
   DOM_CODE_TO_HWCODE,
   getHwCodeDef,
 } from '../hwcodes';
-import { KEY_LAYOUT, TOTAL_KEY_COUNT } from '../layout';
+import {
+  DOM_CODE_TO_KEY_ID,
+  FN_KEY_ID,
+  KEY_LAYOUT,
+  TESTABLE_KEY_COUNT,
+  TOTAL_KEY_COUNT,
+} from '../layout';
 import type { KeyBinding, KeymapData } from '../types';
 
 function makePkt(bytes: number[]): Uint8Array {
@@ -36,6 +42,17 @@ describe('HWCODE & 87-key Layout definitions', () => {
     for (let id = 1; id <= TOTAL_KEY_COUNT; id++) {
       expect(ids.has(id)).toBe(true);
     }
+  });
+
+  it('maps 86 OS-visible DOM KeyboardEvent.code values to physical keyIds (excluding internal Fn)', () => {
+    expect(DOM_CODE_TO_KEY_ID.size).toBe(TESTABLE_KEY_COUNT);
+    expect(TESTABLE_KEY_COUNT).toBe(86);
+    expect(DOM_CODE_TO_KEY_ID.get('Escape')).toBe(1);
+    expect(DOM_CODE_TO_KEY_ID.get('Digit7')).toBe(21);
+    expect(DOM_CODE_TO_KEY_ID.get('Space')).toBe(70);
+    expect(DOM_CODE_TO_KEY_ID.get('PrintScreen')).toBe(75);
+    expect(DOM_CODE_TO_KEY_ID.get('ArrowRight')).toBe(87);
+    expect(Array.from(DOM_CODE_TO_KEY_ID.values())).not.toContain(FN_KEY_ID);
   });
 
   it('includes critical verified HWCODEs including 0x15=7, 0xCC, 0xC7 and V1.1.6 0xB0..0xB2', () => {

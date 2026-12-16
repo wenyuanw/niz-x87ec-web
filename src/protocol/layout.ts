@@ -1,3 +1,4 @@
+import { HWCODE_MAP } from './hwcodes';
 import type { KeyGeometry } from './types';
 
 function rowKeys(
@@ -144,6 +145,18 @@ export const KEY_LAYOUT: readonly KeyGeometry[] = [
 ];
 
 export const KEY_BY_ID: ReadonlyMap<number, KeyGeometry> = new Map(KEY_LAYOUT.map((k) => [k.keyId, k]));
+
+export const FN_KEY_ID = 72;
+
+export const DOM_CODE_TO_KEY_ID: ReadonlyMap<string, number> = new Map(
+  KEY_LAYOUT.flatMap((k) => {
+    if (k.keyId === FN_KEY_ID) return [];
+    const domCode = HWCODE_MAP.get(k.defaultHwcode)?.domCode;
+    return domCode ? [[domCode, k.keyId] as const] : [];
+  }),
+);
+
+export const TESTABLE_KEY_COUNT = DOM_CODE_TO_KEY_ID.size;
 
 export const TOTAL_LAYOUT_UNITS_W = 18.25;
 export const TOTAL_LAYOUT_UNITS_H = 6.35;

@@ -15,10 +15,12 @@ import {
   UploadCloud,
   Wrench,
   X,
+  Zap,
 } from 'lucide-react';
 import { CalibrationPanel } from './components/CalibrationPanel';
 import { KeyboardView } from './components/KeyboardView';
 import { KeyInspector } from './components/KeyInspector';
+import { KeyTesterPanel } from './components/KeyTesterPanel';
 import { MacroStudio } from './components/MacroStudio';
 import { ProfilesPanel } from './components/ProfilesPanel';
 import { StatsPanel } from './components/StatsPanel';
@@ -41,7 +43,7 @@ import type {
 } from './protocol/types';
 import { isWebHidSupported, WebHidTransport } from './protocol/webhid';
 
-type AppTab = 'keymap' | 'macros' | 'profiles' | 'calibration' | 'stats';
+type AppTab = 'keymap' | 'macros' | 'profiles' | 'calibration' | 'tester' | 'stats';
 
 const PROFILES_STORAGE_KEY = 'niz_x87ec_profiles_v1';
 const MACROS_STORAGE_KEY = 'niz_x87ec_macros_v1';
@@ -292,6 +294,7 @@ export function App() {
     { id: 'macros', label: '宏编辑器', icon: <Play className="h-4 w-4" /> },
     { id: 'profiles', label: '配置与备份', icon: <FolderCog className="h-4 w-4" /> },
     { id: 'calibration', label: '电容校准', icon: <Wrench className="h-4 w-4" /> },
+    { id: 'tester', label: '按键检测', icon: <Zap className="h-4 w-4" /> },
     { id: 'stats', label: '按键统计', icon: <BarChart3 className="h-4 w-4" /> },
   ];
 
@@ -578,6 +581,8 @@ export function App() {
             onNotify={notify}
           />
         )}
+
+        {activeTab === 'tester' && <KeyTesterPanel />}
 
         {activeTab === 'stats' && (
           <StatsPanel
