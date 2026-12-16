@@ -1,0 +1,937 @@
+{
+  "format": "niz-x87ec-profile",
+  "version": 1,
+  "exportedAt": "2026-12-16T15:49:37.747Z",
+  "name": "Win+Mac 程序员 CapsLock+ 方案",
+  "deviceModel": "X87EC(S)BLe",
+  "firmwareVersion": "V1.1.6",
+  "keymap": {
+    "layer1": {
+      "1": {
+        "type": "single",
+        "hwcode": 1
+      },
+      "2": {
+        "type": "single",
+        "hwcode": 2
+      },
+      "3": {
+        "type": "single",
+        "hwcode": 3
+      },
+      "4": {
+        "type": "single",
+        "hwcode": 4
+      },
+      "5": {
+        "type": "single",
+        "hwcode": 5
+      },
+      "6": {
+        "type": "single",
+        "hwcode": 6
+      },
+      "7": {
+        "type": "macro",
+        "mode": "times",
+        "repeatCount": 1,
+        "delayMode": "auto",
+        "defaultDelayMs": 15,
+        "events": [
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 54,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 54,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 54,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 54,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 14,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 87,
+            "delayMs": 0
+          },
+          {
+            "hwcode": 87,
+            "delayMs": 0
+          }
+        ],
+        "name": "Markdown 代码块"
+      },
+      "8": {
+        "type": "continuous",
+        "intervalMs": 50,
+        "hwcodes": [
+          130
+        ]
+      },
+      "9": {
+        "type": "single",
+        "hwcode": 9
+      },
+      "10": {
+        "type": "single",
+        "hwcode": 10
+      },
+      "11": {
+        "type": "single",
+        "hwcode": 11
+      },
+      "12": {
+        "type": "single",
+        "hwcode": 12
+      },
+      "13": {
+        "type": "single",
+        "hwcode": 13
+      },
+      "14": {
+        "type": "single",
+        "hwcode": 14
+      },
+      "15": {
+        "type": "single",
+        "hwcode": 15
+      },
+      "16": {
+        "type": "single",
+        "hwcode": 16
+      },
+      "17": {
+        "type": "single",
+        "hwcode": 17
+      },
+      "18": {
+        "type": "single",
+        "hwcode": 18
+      },
+      "19": {
+        "type": "single",
+        "hwcode": 19
+      },
+      "20": {
+        "type": "single",
+        "hwcode": 20
+      },
+      "21": {
+        "type": "single",
+        "hwcode": 21
+      },
+      "22": {
+        "type": "single",
+        "hwcode": 22
+      },
+      "23": {
+        "type": "single",
+        "hwcode": 23
+      },
+      "24": {
+        "type": "single",
+        "hwcode": 24
+      },
+      "25": {
+        "type": "single",
+        "hwcode": 25
+      },
+      "26": {
+        "type": "single",
+        "hwcode": 26
+      },
+      "27": {
+        "type": "single",
+        "hwcode": 27
+      },
+      "28": {
+        "type": "single",
+        "hwcode": 28
+      },
+      "29": {
+        "type": "single",
+        "hwcode": 29
+      },
+      "30": {
+        "type": "single",
+        "hwcode": 30
+      },
+      "31": {
+        "type": "single",
+        "hwcode": 31
+      },
+      "32": {
+        "type": "single",
+        "hwcode": 32
+      },
+      "33": {
+        "type": "single",
+        "hwcode": 33
+      },
+      "34": {
+        "type": "single",
+        "hwcode": 34
+      },
+      "35": {
+        "type": "single",
+        "hwcode": 35
+      },
+      "36": {
+        "type": "single",
+        "hwcode": 36
+      },
+      "37": {
+        "type": "single",
+        "hwcode": 37
+      },
+      "38": {
+        "type": "single",
+        "hwcode": 38
+      },
+      "39": {
+        "type": "single",
+        "hwcode": 39
+      },
+      "40": {
+        "type": "single",
+        "hwcode": 40
+      },
+      "41": {
+        "type": "single",
+        "hwcode": 41
+      },
+      "42": {
+        "type": "single",
+        "hwcode": 156
+      },
+      "43": {
+        "type": "single",
+        "hwcode": 43
+      },
+      "44": {
+        "type": "single",
+        "hwcode": 44
+      },
+      "45": {
+        "type": "single",
+        "hwcode": 45
+      },
+      "46": {
+        "type": "single",
+        "hwcode": 46
+      },
+      "47": {
+        "type": "single",
+        "hwcode": 47
+      },
+      "48": {
+        "type": "single",
+        "hwcode": 48
+      },
+      "49": {
+        "type": "single",
+        "hwcode": 49
+      },
+      "50": {
+        "type": "single",
+        "hwcode": 50
+      },
+      "51": {
+        "type": "single",
+        "hwcode": 51
+      },
+      "52": {
+        "type": "single",
+        "hwcode": 52
+      },
+      "53": {
+        "type": "single",
+        "hwcode": 53
+      },
+      "54": {
+        "type": "single",
+        "hwcode": 54
+      },
+      "55": {
+        "type": "single",
+        "hwcode": 55
+      },
+      "56": {
+        "type": "single",
+        "hwcode": 56
+      },
+      "57": {
+        "type": "single",
+        "hwcode": 57
+      },
+      "58": {
+        "type": "single",
+        "hwcode": 58
+      },
+      "59": {
+        "type": "single",
+        "hwcode": 59
+      },
+      "60": {
+        "type": "single",
+        "hwcode": 60
+      },
+      "61": {
+        "type": "single",
+        "hwcode": 61
+      },
+      "62": {
+        "type": "single",
+        "hwcode": 62
+      },
+      "63": {
+        "type": "single",
+        "hwcode": 63
+      },
+      "64": {
+        "type": "single",
+        "hwcode": 64
+      },
+      "65": {
+        "type": "single",
+        "hwcode": 65
+      },
+      "66": {
+        "type": "single",
+        "hwcode": 66
+      },
+      "67": {
+        "type": "single",
+        "hwcode": 67
+      },
+      "68": {
+        "type": "single",
+        "hwcode": 68
+      },
+      "69": {
+        "type": "single",
+        "hwcode": 69
+      },
+      "70": {
+        "type": "single",
+        "hwcode": 70
+      },
+      "71": {
+        "type": "single",
+        "hwcode": 27
+      },
+      "72": {
+        "type": "single",
+        "hwcode": 156
+      },
+      "73": {
+        "type": "single",
+        "hwcode": 73
+      },
+      "74": {
+        "type": "single",
+        "hwcode": 74
+      },
+      "75": {
+        "type": "single",
+        "hwcode": 168
+      },
+      "76": {
+        "type": "single",
+        "hwcode": 169
+      },
+      "77": {
+        "type": "single",
+        "hwcode": 155
+      },
+      "78": {
+        "type": "single",
+        "hwcode": 111
+      },
+      "79": {
+        "type": "single",
+        "hwcode": 82
+      },
+      "80": {
+        "type": "single",
+        "hwcode": 113
+      },
+      "81": {
+        "type": "single",
+        "hwcode": 84
+      },
+      "82": {
+        "type": "single",
+        "hwcode": 85
+      },
+      "83": {
+        "type": "single",
+        "hwcode": 114
+      },
+      "84": {
+        "type": "single",
+        "hwcode": 87
+      },
+      "85": {
+        "type": "single",
+        "hwcode": 88
+      },
+      "86": {
+        "type": "single",
+        "hwcode": 89
+      },
+      "87": {
+        "type": "single",
+        "hwcode": 90
+      }
+    },
+    "layer2": {
+      "1": {
+        "type": "single",
+        "hwcode": 150
+      },
+      "2": {
+        "type": "none"
+      },
+      "3": {
+        "type": "none"
+      },
+      "4": {
+        "type": "none"
+      },
+      "5": {
+        "type": "none"
+      },
+      "6": {
+        "type": "none"
+      },
+      "7": {
+        "type": "single",
+        "hwcode": 7
+      },
+      "8": {
+        "type": "single",
+        "hwcode": 8
+      },
+      "9": {
+        "type": "none"
+      },
+      "10": {
+        "type": "single",
+        "hwcode": 151
+      },
+      "11": {
+        "type": "single",
+        "hwcode": 112
+      },
+      "12": {
+        "type": "single",
+        "hwcode": 109
+      },
+      "13": {
+        "type": "single",
+        "hwcode": 108
+      },
+      "14": {
+        "type": "none"
+      },
+      "15": {
+        "type": "none"
+      },
+      "16": {
+        "type": "none"
+      },
+      "17": {
+        "type": "none"
+      },
+      "18": {
+        "type": "none"
+      },
+      "19": {
+        "type": "none"
+      },
+      "20": {
+        "type": "none"
+      },
+      "21": {
+        "type": "none"
+      },
+      "22": {
+        "type": "none"
+      },
+      "23": {
+        "type": "none"
+      },
+      "24": {
+        "type": "none"
+      },
+      "25": {
+        "type": "single",
+        "hwcode": 144
+      },
+      "26": {
+        "type": "single",
+        "hwcode": 145
+      },
+      "27": {
+        "type": "single",
+        "hwcode": 84
+      },
+      "28": {
+        "type": "single",
+        "hwcode": 42
+      },
+      "29": {
+        "type": "none"
+      },
+      "30": {
+        "type": "none"
+      },
+      "31": {
+        "type": "none"
+      },
+      "32": {
+        "type": "none"
+      },
+      "33": {
+        "type": "single",
+        "hwcode": 178
+      },
+      "34": {
+        "type": "single",
+        "hwcode": 176
+      },
+      "35": {
+        "type": "single",
+        "hwcode": 82
+      },
+      "36": {
+        "type": "single",
+        "hwcode": 87
+      },
+      "37": {
+        "type": "single",
+        "hwcode": 85
+      },
+      "38": {
+        "type": "none"
+      },
+      "39": {
+        "type": "none"
+      },
+      "40": {
+        "type": "none"
+      },
+      "41": {
+        "type": "single",
+        "hwcode": 177
+      },
+      "42": {
+        "type": "single",
+        "hwcode": 156
+      },
+      "43": {
+        "type": "none"
+      },
+      "44": {
+        "type": "none"
+      },
+      "45": {
+        "type": "none"
+      },
+      "46": {
+        "type": "none"
+      },
+      "47": {
+        "type": "single",
+        "hwcode": 171
+      },
+      "48": {
+        "type": "none"
+      },
+      "49": {
+        "type": "single",
+        "hwcode": 88
+      },
+      "50": {
+        "type": "single",
+        "hwcode": 89
+      },
+      "51": {
+        "type": "single",
+        "hwcode": 90
+      },
+      "52": {
+        "type": "none"
+      },
+      "53": {
+        "type": "none"
+      },
+      "54": {
+        "type": "none"
+      },
+      "55": {
+        "type": "none"
+      },
+      "56": {
+        "type": "none"
+      },
+      "57": {
+        "type": "none"
+      },
+      "58": {
+        "type": "none"
+      },
+      "59": {
+        "type": "none"
+      },
+      "60": {
+        "type": "single",
+        "hwcode": 172
+      },
+      "61": {
+        "type": "none"
+      },
+      "62": {
+        "type": "none"
+      },
+      "63": {
+        "type": "none"
+      },
+      "64": {
+        "type": "none"
+      },
+      "65": {
+        "type": "none"
+      },
+      "66": {
+        "type": "none"
+      },
+      "67": {
+        "type": "single",
+        "hwcode": 152
+      },
+      "68": {
+        "type": "none"
+      },
+      "69": {
+        "type": "single",
+        "hwcode": 155
+      },
+      "70": {
+        "type": "none"
+      },
+      "71": {
+        "type": "single",
+        "hwcode": 71
+      },
+      "72": {
+        "type": "single",
+        "hwcode": 156
+      },
+      "73": {
+        "type": "none"
+      },
+      "74": {
+        "type": "none"
+      },
+      "75": {
+        "type": "single",
+        "hwcode": 78
+      },
+      "76": {
+        "type": "single",
+        "hwcode": 167
+      },
+      "77": {
+        "type": "single",
+        "hwcode": 159
+      },
+      "78": {
+        "type": "single",
+        "hwcode": 81
+      },
+      "79": {
+        "type": "single",
+        "hwcode": 170
+      },
+      "80": {
+        "type": "single",
+        "hwcode": 83
+      },
+      "81": {
+        "type": "single",
+        "hwcode": 168
+      },
+      "82": {
+        "type": "single",
+        "hwcode": 169
+      },
+      "83": {
+        "type": "single",
+        "hwcode": 86
+      },
+      "84": {
+        "type": "single",
+        "hwcode": 133
+      },
+      "85": {
+        "type": "none"
+      },
+      "86": {
+        "type": "single",
+        "hwcode": 134
+      },
+      "87": {
+        "type": "none"
+      }
+    }
+  },
+  "macros": [
+    {
+      "id": "macro-md-codeblock",
+      "name": "Markdown 代码块",
+      "mode": "times",
+      "repeatCount": 1,
+      "delayMode": "auto",
+      "defaultDelayMs": 15,
+      "events": [
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 87,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 87,
+          "delayMs": 0
+        }
+      ],
+      "updatedAt": 1797436177747
+    },
+    {
+      "id": "macro-md-codeblock-shift-enter",
+      "name": "AI 聊天代码块 (Shift+Enter)",
+      "mode": "times",
+      "repeatCount": 1,
+      "delayMode": "auto",
+      "defaultDelayMs": 15,
+      "events": [
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 55,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 54,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 55,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 14,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 87,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 87,
+          "delayMs": 0
+        }
+      ],
+      "updatedAt": 1797436177747
+    },
+    {
+      "id": "macro-mouse-left-hold-50ms",
+      "name": "鼠标左键按住连点 (50ms)",
+      "mode": "hold",
+      "repeatCount": 0,
+      "delayMode": "auto",
+      "defaultDelayMs": 25,
+      "events": [
+        {
+          "hwcode": 130,
+          "delayMs": 0
+        },
+        {
+          "hwcode": 130,
+          "delayMs": 0
+        }
+      ],
+      "updatedAt": 1797436177747
+    }
+  ]
+}
